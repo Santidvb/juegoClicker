@@ -1,0 +1,129 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.button{
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+}
+button:hover{
+    cursor: pointer;
+}
+
+h4{
+font-size: 30px;
+}
+
+.v{
+    display: block;
+}
+.h{
+   display: none;
+}
+
+.invisible{
+    visibility: hidden;
+}
+
+/*puntajes*/
+
+.text{
+    margin: 0;
+    cursor: default;
+    user-select: none;
+}
+
+
+/*cajas y puntos*/
+.caja{
+    position: relative;
+    display: flex;
+    margin-top: 10px;
+    width: 90vw;
+    height: 80vh;
+    border: 2px solid black;
+}
+.punto{
+    position: absolute;
+    border: 2px solid black;
+    border-radius: 50%;
+    width: clamp(15px, 5vw, 50px);
+    height: clamp(15px, 5vw, 50px);
+}
+.puntoGrande{
+    position: absolute;
+    border: 4px solid black;
+    border-radius: 50%;
+    width: clamp(35px, 12vw, 100px);
+    height: clamp(35px, 12vw, 100px);
+}
+.puntoJackpot{
+    background: linear-gradient(90deg, #f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00);
+    background-size: 200% 200%;
+    position: absolute;
+    border: 4px solid black;
+    border-radius: 50%;
+    width: clamp(70px, 20vw, 200px);
+    height: clamp(70px, 20vw, 200px);
+    animation: jackpot 2s infinite linear;
+}
+
+@keyframes jackpot{
+0% {
+    background-position: 0% 50%;
+    }
+100% {
+    background-position: 100% 50%;
+    }
+}
+
+
+/**Tienda**/
+
+.tiendaBtn{
+    width: clamp(50px, 20vw, 200px);
+    height:clamp(20px, 10vh, 140px);
+    font-size: clamp(10px, 5vw, 25px);
+}
+
+
+h3{
+    margin: 10px;
+    height: clamp(9px, 2vh, 38px);
+    width: clamp(130px, 100%, 250px);
+    user-select: none;
+    font-size: 16px;
+}
+h5{
+    margin: 5px;
+    height: clamp(9px, 2vh, 38px);
+    font-size: 18px;
+    user-select: none;
+}
+
+.tienda{ 
+    width: 100%;
+    background: purple;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.tiendaBoton{
+    width: clamp(35px, 13vw, 90px);
+    height: clamp(15px, 12vw, 30px);
+    font-size: clamp(8px, 2vw, 20px);
+    margin: 10px;
+    margin-top: 18px;
+}
+
+.mejora{
+    background: yellow;
+    border: 2px solid black;
+    display: flex;
+    width: 100%;
+    height: 19%;
+    margin-top: 10px;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="utf-8" />
+<title>Prueba</title>
+<meta name="generator" content="Geany 2.0" />
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!--Fuera de la caja-->
+    <button id="boton" class="button h">Comenzar</button>
+    
+    <button id="tiendaBtn" class="tiendaBtn h">Tienda</button>
+    <h4 class="h text" id="text">Clicks: <span id="1">0</span> || Puntos: <span id="0">0</span></h4>
+
+    <div class="caja" id="caja">
+		
+		<!--Puntos-->
+		<div id="puntosBox" class="h">
+            <button id="punto" class="punto h"></button>
+            <button id="puntoGrande" class="puntoGrande h"></button>
+            <button id="puntoJackpot" class="puntoJackpot h"></button>
+        </div>
+        <!--Tienda-->
+    <div id="tiendaCompleta" class="tienda h">
+		
+		
+        <div class="mejora">
+            <h3>Multiplicador Nivel <span id="multi1">0</span><br>Multiplicador: <span id="multi2">1</span>x</h3> 
+            <button class="tiendaBoton" id="multiButton"><span id="multi4">Mejorar</span></button>
+            <h5 id="multiPrice" class="invisible"><span id="multi3">100</span> Puntos</h5>
+        </div>
+        <div class="mejora">
+            <h3>Suerte Nivel <span id="lucky1">0</span><br>Suerte: <span id="lucky2">1</span>x</h3> 
+            <button class="tiendaBoton" id="luckyButton"><span id="lucky4">Mejorar</span></button>
+            <h5 id="luckyPrice" class="invisible"><span id="lucky3">500</span> Puntos</h5>
+        </div>
+        
+        
+        
+        
+    </div>    
+    </div>
+
+<script src="app.js"></script>
+</body>
+
+</html>
